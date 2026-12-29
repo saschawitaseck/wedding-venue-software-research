@@ -73,3 +73,7 @@ The script verifies the two included CSV snapshots, reconciles the geographic to
 [Carver](https://meetcarver.com/what-is-carver) is being built as the social app for local business owners, starting with wedding venues: a place where they meet each other, share real progress from their work and run their business. Carver funded the research and created the worksheet. No vendor, including Carver, has been scored here. The scenarios describe things to check, not claims about a product.
 
 Suggested citation: Carver, *Wedding venue software: what happens when the guest list changes?* December 29, 2026. Cite the [versioned snapshot](https://github.com/saschawitaseck/wedding-venue-software-research/tree/v1.0.0) and the study used. For corrections, identify the table and calculation without including any customer information.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
