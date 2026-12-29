@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+type: dataset
+message: "Cite the archived version and identify which of the two studies you used."
+title: "Wedding venue software: what happens when the guest list changes?"
+authors:
+  - name: Carver
+date-released: 2026-12-29
+version: "1.0.0"
+url: "https://github.com/saschawitaseck/wedding-venue-software-research/tree/v1.0.0"
+abstract: "A secondary analysis of two Carver studies of US wedding venue websites, with reproducible tables on Saturday pricing, availability wording, fee wording and guest-count fields. Includes a separate buyer worksheet with ten fictional scenarios. No software is rated."
+keywords:
+  - wedding venues
+  - booking software
+  - guest capacity
+  - venue pricing
