@@ -8,6 +8,8 @@ When you open the tour notes on Saturday morning, which number do you see?
 
 This is a fictional example, but it grew out of a question we could measure. How often does a venue website show a guest figure **and** give the couple a clear place to enter theirs?
 
+[Check the Carver payment preview against three fictional jobs](walkthrough.md) · [Report an observation](https://github.com/saschawitaseck/wedding-venue-software-research/issues/new?template=observation.md)
+
 ## What a couple can tell you before the tour
 
 In a study of 15,888 US wedding venue websites, Carver identified 2,567 sites where the selected event form mentioned weddings. Among those, 1,293 sites showed at least one “up to” guest figure. On **543 of those 1,293 sites**, the scan couldn't identify a guest-count field from its label or input hints.
