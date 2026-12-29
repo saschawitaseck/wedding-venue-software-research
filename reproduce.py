@@ -69,6 +69,19 @@ def main():
         print(f"{label}: {n}/{den} ({n/den:.1%})")
     print(f"Sites with a guest figure but no strict field match: {shown-strict}")
     OUT.mkdir(exist_ok=True)
+    # Compare signals within one snapshot. Do not combine with the other sample.
+    signals = [["area", "sites", "four_digit_amount", "saturday_quote",
+                "amount_without_saturday_quote", "saturday_near_amount_without_quote"]]
+    for area in ["Sample"] + sorted(states):
+        group = [r for r in price if area == "Sample" or r["state"] == area]
+        assert all(int(r["quote"]) <= int(r["sat_amount"]) <= int(r["amount"])
+                   for r in group)
+        amount, quote, near = (sum(int(r[k]) for r in group)
+                               for k in ("amount", "quote", "sat_amount"))
+        signals.append([area, len(group), amount, quote, amount-quote, near-quote])
+    assert signals[1][1:] == [sum(row[i] for row in signals[2:]) for i in range(1,6)]
+    print("Pricing signals:", signals[1])
+    save("pricing-signals.csv", signals)
     save("saturday.csv", by_site)
     save("guest-count.csv", guest)
 

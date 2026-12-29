@@ -22,6 +22,10 @@ The distinction matters. A free-text box might let someone type “140 to 160.�
 
 [Original study and sampling rules](https://meetcarver.com/wedding-venue-industry-index) · [Breakdown](results/guest-count.csv)
 
+## Is that the Saturday price or just the deposit?
+
+[Read the December 29 analysis and try the two-minute exercise](saturday.md). We found a four-digit or larger dollar amount on 384 sites. On 266 of those we couldn't confirm a Saturday rental or package price in the sampled pages.
+
 ## Can we afford a Saturday here?
 
 In a separate study, we read up to four pages each on 1,000 venue sites across ten states. We found a Saturday rental or package price on 118 sites. A starting price or range could qualify. Here’s what else appeared in the text on those 118 sites.
@@ -60,7 +64,7 @@ Download the repository and run the following command with Python 3.9 or later. 
 python3 reproduce.py
 ```
 
-The script verifies the two included CSV snapshots, reconciles the geographic totals and regenerates both tables in [results](results/). It reproduces the calculations from published classifications. It does not repeat the underlying website visits. See [methods and limitations](METHODS.md).
+The script verifies the two included CSV snapshots, reconciles the geographic totals and regenerates the tables in [results](results/). It reproduces the calculations from published classifications. It does not repeat the underlying website visits. See [methods and limitations](METHODS.md).
 
 ## Who made this?
 

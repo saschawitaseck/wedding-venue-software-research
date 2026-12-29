@@ -1,0 +1,7 @@
+Product,Plan,Version,Date,Case,Question,Expected,Observed,Manual steps,Evidence,Result
+,,,,Known rental,Rental cost,6000 USD,,,,Untested
+,,,,Known rental,Outstanding balance,4000 USD,,,,Untested
+,,,,Known rental,Is September 18 confirmed?,Unverified,,,,Untested
+,,,,Price on request,Rental cost,Unknown,,,,Untested
+,,,,Price on request,Outstanding balance,Unknown,,,,Untested
+,,,,Price on request,Is September 18 confirmed?,Unverified,,,,Untested

@@ -1,0 +1,12 @@
+area,sites,four_digit_amount,saturday_quote,amount_without_saturday_quote,saturday_near_amount_without_quote
+Sample,1000,384,118,266,9
+CA,100,31,4,27,1
+FL,100,42,16,26,1
+GA,100,36,9,27,0
+MI,100,45,18,27,2
+NC,100,45,16,29,0
+NY,100,28,5,23,0
+OH,100,43,17,26,2
+PA,100,29,5,24,1
+TX,100,46,12,34,1
+VA,100,39,16,23,1
