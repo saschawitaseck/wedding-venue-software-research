@@ -1,6 +1,6 @@
 # Which couple would you call on Monday?
 
-[Watch the 22-second Carver preview](https://youtu.be/K1GGQoSZIlI). Pause at the list of payments before the filter opens. Who is late, who is due today, and who still has time?
+Pause at the list of payments before the filter opens. Who is late, who is due today, and who still has time?
 
 If you're comparing other software, enter the same fictional jobs in an isolated demo with notifications and payment collection off. Use Monday, December 21, 2026 as the example date, or shift every date by the same number of days. Never use a real couple or send a reminder.
 
@@ -15,10 +15,10 @@ If you're comparing other software, enter the same fictional jobs in an isolated
 
 | Where to look | What is visible |
 |---|---|
-| [Money overview](https://youtu.be/K1GGQoSZIlI?t=1) | One late payment. The next seven days show two payments totaling $12,000. |
-| [Payment list](https://youtu.be/K1GGQoSZIlI?t=6) | Grace and Henry are three days late. Noah and Amelia are due today. Lily and Owen are due Thursday. |
-| [Filter](https://youtu.be/K1GGQoSZIlI?t=12) | The Late line shows $9,000. The For review line includes today's payment and shows $14,000. |
-| [Payment check](https://youtu.be/K1GGQoSZIlI?t=17) | The December 18 final payment and the link to Grace and Henry’s file appear together. |
+| Money overview | One late payment. The next seven days show two payments totaling $12,000. |
+| Payment list | Grace and Henry are three days late. Noah and Amelia are due today. Lily and Owen are due Thursday. |
+| Filter | The Late line shows $9,000. The For review line includes today's payment and shows $14,000. |
+| Payment check | The December 18 final payment and the link to Grace and Henry’s file appear together. |
 
 These are selected screens in a founder-produced preview. The venue and couples are fictional. The video doesn't show a bank connection, a payment arriving, a reminder being sent or any live customer outcome.
 </details>
